@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Kassim Moutary 👋
 
-<!--
-**Kassim-Moutary/Kassim-Moutary** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Rising high school senior and aspiring computer engineer, exploring **AI, Computer Vision, and Embedded Systems**. I like building things that combine code with the physical world — from computer vision models to robotics and microcontroller projects.
 
-Here are some ideas to get you started:
+## 🔭 What I'm working on
+- Building a portfolio of Arduino & embedded systems projects
+- Computer Vision project from VCU AI Camp
+- Robotics Academy projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🌱 Currently learning
+- Embedded systems (Arduino / C++)
+- Circuit design & electronics fundamentals
+
+## 📫 Connect with me
+- LinkedIn: *(coming soon)*
+- Portfolio: *(coming soon)*
+
+## 🛠️ Skills
+Python · Computer Vision · Arduino · C++ · Circuit Design *(learning)*
