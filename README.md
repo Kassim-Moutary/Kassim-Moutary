@@ -12,7 +12,7 @@ Rising high school senior and aspiring computer engineer, exploring **AI, Comput
 - Circuit design & electronics fundamentals
 
 ## 📫 Connect with me
-- LinkedIn: *(coming soon)*
+- LinkedIn:[linkedin.com/in/kassim-moutary](https://www.linkedin.com/in/kassim-moutary)
 - Portfolio: [kassim-moutary.github.io](https://kassim-moutary.github.io)
 
 ## 🛠️ Skills
