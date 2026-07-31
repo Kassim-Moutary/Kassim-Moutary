@@ -13,7 +13,7 @@ Rising high school senior and aspiring computer engineer, exploring **AI, Comput
 
 ## 📫 Connect with me
 - LinkedIn: *(coming soon)*
-- Portfolio: *(coming soon)*
+- Portfolio: [kassim-moutary.github.io](https://kassim-moutary.github.io)
 
 ## 🛠️ Skills
 Python · Computer Vision · Arduino · C++ · Circuit Design *(learning)*
